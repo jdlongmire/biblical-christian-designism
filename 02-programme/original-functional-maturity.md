@@ -1,7 +1,7 @@
 # A Design-Theoretic Argument for Original Functional Maturity
 
 James D. (JD) Longmire | [ORCID 0009-0009-1383-7698](https://orcid.org/0009-0009-1383-7698)  
-2026-12-27  
+2026-12-27 | DOI: [10.5281/zenodo.25678235](https://doi.org/10.5281/zenodo.25678235)  
 Human-Curated, AI-Enabled (HCAE)
 
 ## Abstract
