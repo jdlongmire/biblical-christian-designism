@@ -70,7 +70,41 @@ As established in the philosophy of science (Duhem, 1954; Quine, 1951), empirica
 
 The resulting interpretation is internally coherent given its stated premises. It does not prove those premises, nor does it render rival frameworks internally incoherent. It does demonstrate that, once the premises are accepted, original functional maturity is a direct deductive implication rather than an ad hoc rescue device, and that historical methods restricted to ordinary developmental assumptions cannot, by themselves, rule it out.
 
-## 7. Conclusion
+## 7. Objections and responses
+
+### 1. Functional maturity is merely appearance of age, and therefore deceptive
+
+Response: Age is inferred from present state plus assumptions about initial conditions and process history; maturity itself is a functional state. A created adult, seed-bearing plant, shining star, or thermally active planet need not encode a false biography. The model predicts functional completeness, not fabricated historical traces. Where a feature has no plausible function and serves only to imitate a specific past event, it falls outside this argument and requires separate treatment (Bergman, 2011; Sarfati, 2015).
+
+### 2. Exact daughter ratios remain unexplained
+
+Response: Exact ratios are contingent initial conditions within a functional envelope. Creation was initiated "very good," not statically perfect, so the model must account for very good functional results, not derive every exact ratio. Naturalistic accounts likewise do not predict exact terrestrial ratios a priori; they fit them through initial conditions, accretion, differentiation, and subsequent processes. Symmetric explanatory flexibility applies.
+
+### 3. Auxiliary hypotheses make the model unfalsifiable
+
+Response: Auxiliaries are not unlimited. Each must have independent motivation, specified scope, and consequences that can fail. Flood redistribution, created diversity, and subsequent decay can be assessed separately. The core claim would be weakened if daughter reservoirs systematically lacked functional roles, required incoherent initial states, or forced auxiliary claims contradicted by independent evidence. Duhem-Quine holism permits auxiliary revision; it does not grant immunity from comparative assessment (Duhem, 1954; Quine, 1951).
+
+### 4. Not every daughter product is functionally necessary
+
+Response: Correct, and the argument does not require universal necessity. It requires broad functional suitability across integrated reservoirs: radiogenic heat, lead and helium inventories, argon and nitrogen reservoirs, soil and ocean chemistry, and created genetic diversity. Some products may be incidental, post-Fall, Flood-redistributed, or produced by later decay. The claim is comparative and systemic, not that every atom was individually indispensable.
+
+### 5. Radiogenic heat does not prove created maturity
+
+Response: Agreed. Radiogenic heating is one functional consequence within a larger pattern, not a standalone proof. Secular cooling and core processes also contribute to present heat flow. The argument is that parent and daughter inventories form a coherent functional system under the maturity model, whereas a purely historical reading must treat the daughter side as elapsed-time residue. Comparative adequacy, not a single heat figure, carries the inference (Davies & Davies, 2010; Nimmo et al., 2020).
+
+### 6. Flood geology and created diversity are contested auxiliaries
+
+Response: They are auxiliaries, and this summary does not pretend otherwise. Their support must come from the wider Biblical World Model programme. Contested status does not remove them from consideration; it assigns them an evidential burden. Naturalistic accounts also rely on auxiliaries concerning initial conditions, unseen reservoirs, impact history, atmospheric loss, and evolutionary rates. Symmetry requires both sides to expose and defend their auxiliaries.
+
+### 7. Symmetry means both models explain the data equally well
+
+Response: Symmetric explanatory flexibility means equal permission to use initial conditions and auxiliaries, not equal truth or equal explanatory success. Comparison then turns on coherence, independent support, predictive risk, consilience, and the number and quality of assumptions required. Symmetry removes an artificial handicap; it does not declare a tie.
+
+### 8. The biblical pattern does not automatically extend to isotope ratios
+
+Response: The bridge is functional, not verbal. Scripture presents systems commissioned ready for appointed roles; isotope systems are part of the physical machinery sustaining heat, chemistry, and planetary operation. If that machinery belongs to the created order, its initial state should be functionally suitable rather than restricted to parent-only inventories. The extension is an inference from the pattern and remains open to challenge at exactly that joint.
+
+## 8. Conclusion
 
 If the order of reality is best explained by design, the biblical God is the best-specified Designer, and Scripture reliably constrains expectations about origins, then the original creation should be expected to have been functionally mature. Historical methods that rely solely on the extrapolation of present-day developmental processes therefore risk misidentifying originally instantiated features. Auxiliary resources within a young-earth framework, Flood processes for the geological record, created genetic diversity for biological variation, and the original instantiation of a life-supportive radiogenic heat budget alongside functionally active daughter reservoirs, allow major domains of the empirical record to be accommodated without immediate contradiction. The interpretation remains underdetermined by the measurements alone and is coherent precisely to the extent that the design-theoretic and scriptural premises are granted.
 
