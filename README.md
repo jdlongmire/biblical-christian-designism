@@ -94,6 +94,7 @@ Programme homes working under this governing layer:
 
 - [Biblical World Model](https://github.com/jdlongmire/biblical-worldmodel): the BWM programme home (public site, manuscript, work packages, and the Illustrated atlas), whose core framework programme is Designed Functional Maturity.
 - [Designed Functional Maturity](https://github.com/jdlongmire/designed-functional-maturity): the core framework programme within the Biblical World Model, carrying its own charter hard core in its PROGRAMME.md.
+- [A Design-Theoretic Argument for Original Functional Maturity](02-programme/original-functional-maturity.md): summary argument for original functional maturity, "very good" not statically perfect, with symmetric explanatory flexibility.
 
 ---
 

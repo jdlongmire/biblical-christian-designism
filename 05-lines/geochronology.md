@@ -8,6 +8,8 @@
 
 ## Position
 
+Functional maturity of origins.Summary argument: [Original Functional Maturity](../02-programme/original-functional-maturity.md).
+
 Functional maturity of origins. A fiat act deploys a system in operational condition, and the physical state at deployment includes whatever inventory the system requires to function. Isotopic ratios in created rock are constitutive, carrying chronological weight only for post-fiat processes.
 
 Distinguished from the older appearance-of-age proposal by two considerations: functional necessity of the radiogenic inventory for habitability, quantified by geoneutrino measurement, and the claim that the framing predicts cross-system concordance rather than merely surviving it.

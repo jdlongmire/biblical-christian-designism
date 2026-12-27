@@ -43,6 +43,8 @@ The programme claims the same latitude to introduce, hold and revise auxiliary h
 
 ## A-001 – Functional maturity of origins
 
+Summary argument: [Original Functional Maturity](../02-programme/original-functional-maturity.md).
+
 **Disposition:** `ADOPTED` (load-bearing)
 
 A fiat act deploys a system in operational condition, and the physical state at deployment includes whatever inventory the system requires in order to function. Isotopic ratios in created rock are constitutive features of a working planet and carry chronological weight only for post-fiat processes.
