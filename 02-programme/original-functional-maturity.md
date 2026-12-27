@@ -62,6 +62,14 @@ Whereas foundational planetary chemistry is addressed through mature instantiati
 
 Similarly, biological diversity within created kinds can be addressed by positing original high heterozygosity (designed allelic variation) followed by ordinary processes of recombination, mutation, selection, and genetic drift. Models such as Created Heterozygosity and Natural Processes (CHNP) aim to generate observed genotypic and phenotypic diversity on short timescales without requiring deep-time molecular clocks (Jeanson & Lisle, 2016). Like Flood geology, these are auxiliary resources whose empirical success can be evaluated independently; they are not entailed by the design-theoretic premises alone, but they remain coherent options once those premises are granted and a young-earth chronology is adopted.
 
+### 5.4 Nested genetic distances and common design
+
+Nested genetic distances also fit original functional maturity through common design. Genomes fall into groups within groups, and shared regulatory switches, protein folds, and error-correction routines recur where organisms face common engineering problems: placentation, neural wiring, immune defense, and developmental timing. Design predicts reuse of working modules. A hierarchy of function is therefore expected alongside diversification within created kinds.
+
+Endogenous retroviruses illustrate the point. Some endogenous retroviral elements perform essential placental functions through syncytins, while others contribute regulatory activity (Dupressoir et al., 2012). Retroviral integration is also nonrandom, guided by host factors and chromatin context (Kvaratskhelia et al., 2014). Shared position can therefore reflect shared regulatory architecture and targeted deployment, not only shared ancestry. Modular presence and absence across lineages likewise fit design reuse: deploy the element where the system needs it, omit it where it is not needed.
+
+Ewert's dependency graph formalizes this expectation. Modeling species as sharing modules, as software projects reuse libraries, fit gene-family distribution better than a single tree in the datasets examined (Ewert, 2018). For original functional maturity, nested distances are not merely a problem to absorb. They are positive evidence of common design features placed intentionally across created kinds: a hierarchy of function, not only a record of descent.
+
 ## 6. Underdetermination and Coherence
 
 As established in the philosophy of science (Duhem, 1954; Quine, 1951), empirical observations underdetermine theory choice because hypotheses are evaluated alongside auxiliary assumptions rather than in isolation. Here, the observational data underdetermine the choice between ordinary long-term developmental readings and readings that combine original functional maturity with catastrophic and rapid-diversification auxiliaries. What selects between them is the set of background commitments regarding initial conditions, rate constancy, the permissible scope of ordinary versus non-ordinary processes, and the epistemic weight assigned to independent sources such as Scripture. Underdetermination therefore leaves the mature-creation expectation open; it does not close the question in favor of the ordinary-process reading.
@@ -110,8 +118,11 @@ If the order of reality is best explained by design, the biblical God is the bes
 
 - Bergman, J. R. (2011). The case for the mature creation hypothesis. *Creation Research Society Quarterly*, 48(2), 168-177.
 - Davies, J. H., & Davies, D. R. (2010). Earth's surface heat flux. *Solid Earth*, 1(1), 5-24. https://doi.org/10.5194/se-1-5-2010
+- Dupressoir, A., Lavialle, C., & Heidmann, T. (2012). From ancestral infectious retroviruses to bona fide cellular genes: Role of the captured syncytins in placentation. *Placenta*, 33(9), 663-671. https://doi.org/10.1016/j.placenta.2012.05.005
 - Duhem, P. (1954). *The Aim and Structure of Physical Theory* (P. P. Wiener, Trans.). Princeton University Press. (Original work published 1906)
+- Ewert, W. (2018). The dependency graph of life. *BIO-Complexity*, 2018(3), 1-27. https://doi.org/10.5048/BIO-C.2018.3
 - Jeanson, N. T., & Lisle, J. (2016). On the origin of eukaryotic species' genotypic and phenotypic diversity: Genetic clocks, population growth curves, and comparative nuclear genome analyses suggest created heterozygosity in combination with natural processes as a major mechanism. *Answers Research Journal*, 9, 81-122.
+- Kvaratskhelia, M., Sharma, A., Larue, R. C., Serrao, E., & Engelman, A. (2014). Molecular mechanisms of retroviral integration site selection. *Nucleic Acids Research*, 42(16), 10209-10225. https://doi.org/10.1093/nar/gku769
 - Nimmo, F., Primack, J., Faber, S. M., Ramirez-Ruiz, E., & Safarzadeh, M. (2020). Radiogenic heating and its influence on rocky planet dynamos and habitability. *The Astrophysical Journal Letters*, 903, L37. https://doi.org/10.3847/2041-8213/abc251
 - Quine, W. V. O. (1951). Two dogmas of empiricism. *The Philosophical Review*, 60(1), 20-43. https://doi.org/10.2307/2181906
 - Sarfati, J. (2015). *The Genesis Account: A theological, historical, and scientific commentary on Genesis 1-11* (pp. 173-177). Creation Book Publishers. Web extract: God created with functional maturity, not 'appearance of age'. https://creation.com/en/articles/is-apparent-age-biblical
